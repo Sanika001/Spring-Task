@@ -1,5 +1,6 @@
 package Task5List;
 
+import org.springframework.context.ApplicationContext;
 import org.springframework.context.support.ClassPathXmlApplicationContext;
 
 public class MainStud 
@@ -8,6 +9,9 @@ public class MainStud
 	{
 		ApplicationContext context =
 				new ClassPathXmlApplicationContext("Task5List/applicationContext.xml");
+		
+		Student s = (Student) context.getBean("Student");
+		s.displayStudentDetails();
 	}
 
 }
