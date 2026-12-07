@@ -4,11 +4,11 @@ import java.util.List;
 
 public class Student 
 {
-	private Integer studentid;
+	private int studentid;
 	private String studentname;
 	private List<String> courses;
 	
-	public void setStudentid(Integer studentid) 
+	public void setStudentid(int studentid) 
 	{
 		this.studentid = studentid;
 	}
