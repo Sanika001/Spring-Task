@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Address Bean: Constructor Injection -->
+
+    <bean id="address" class="Task4.address">
+
+        <constructor-arg value="12-B"/>
+        <constructor-arg value="Lake View Road"/>
+        <constructor-arg value="Hyderabad"/>
+        <constructor-arg value="Telangana"/>
+        <constructor-arg value="500001"/>
+
+    </bean>
+
+    <!-- Student Bean: Setter Injection -->
+
+    <bean id="student" class="Task4.studentAdd">
+
+        <property name="name" value="Rahul"/>
+        <property name="rollNumber" value="1"/>
+
+        <property name="math_Marks" value="80"/>
+        <property name="science_Marks" value="85"/>
+        <property name="english_Marks" value="75"/>
+        <property name="PHE_Marks" value="90"/>
+        <property name="nativLang_Marks" value="90"/>
+
+        <property name="address" ref="address"/>
+
+    </bean>
+
+</beans>
