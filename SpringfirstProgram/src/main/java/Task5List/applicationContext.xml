@@ -6,8 +6,8 @@
         http://www.springframework.org/schema/jee http://www.springframework.org/schema/jee/spring-jee.xsd"> <!-- bean definitions here -->
 
 <bean id="Student" class="Task5List.Student">
-<property name="studnetid" value="101"/>
-<property name="studnetname" value="sagima"/>
+<property name="studentid" value="101"/>
+<property name="studentname" value="sagima"/>
 <property name="courses" >
 <list>
 <value>java</value>
