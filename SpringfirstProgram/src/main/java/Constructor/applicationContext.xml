@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <?xml version="1.0" encoding="UTF-8"?>
 <beans xmlns="http://www.springframework.org/schema/beans"
        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -13,4 +14,21 @@
     <constructor-arg value="IT"/>
     
 </bean>
+=======
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="emp" class="Constructor.Employee">
+    
+    <constructor-arg value="101"/>
+    <constructor-arg value="sagima"/>
+    <constructor-arg value="70000"/>
+    <constructor-arg value="IT"/>
+    
+</bean>
+>>>>>>> 337d470c5028d9f6d54c74b91395b2d75b00e70d
 </beans>
