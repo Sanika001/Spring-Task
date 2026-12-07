@@ -18,24 +18,4 @@ public class MainBank {
         b.withdrawMoney();
         b.chechBalance();
     }
-package StaticNonStatic;
-
-import org.springframework.context.ApplicationContext;
-import org.springframework.context.support.ClassPathXmlApplicationContext;
-
-public class MainBank {
-
-    public static void main(String[] args) {
-
-        ApplicationContext context =
-                new ClassPathXmlApplicationContext("StaticNonStatic/applicationContext.xml");
-
-        bank b = (bank) context.getBean("bank");
-        
-        b.welcome();
-        b.openAccount();
-        b.depositMoney();
-        b.withdrawMoney();
-        b.chechBalance();
-    }
 }

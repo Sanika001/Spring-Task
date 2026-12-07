@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 <?xml version="1.0" encoding="UTF-8"?>
 <beans xmlns="http://www.springframework.org/schema/beans"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -20,26 +19,3 @@
 
 
 </beans>
-=======
-<?xml version="1.0" encoding="UTF-8"?>
-<beans xmlns="http://www.springframework.org/schema/beans"
-    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-    xmlns:jee="http://www.springframework.org/schema/jee" xsi:schemaLocation="
-        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd
-        http://www.springframework.org/schema/jee http://www.springframework.org/schema/jee/spring-jee.xsd"> <!-- bean definitions here -->
-
-<bean id="Dept" class="Setter.Dept">
-<property name="departmentid" value="501"/>
-<property name="departmentname" value="IT"/>
-</bean>
-
-<bean id="Emp" class="Setter.Emp">
-<property name="employeeId" value="1001"/>
-<property name="employeeName" value="sagima"/>
-<property name="salary" value="45000"/>
-<property name="department" ref="Dept"/>
-</bean>
-
-
-</beans>
->>>>>>> 337d470c5028d9f6d54c74b91395b2d75b00e70d
