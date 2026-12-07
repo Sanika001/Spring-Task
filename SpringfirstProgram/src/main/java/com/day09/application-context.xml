@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="studentResume" class="com.day09.resume">
+
+        <!-- Constructor Injection
+        <constructor-arg value="B.tech"></constructor-arg>
+        <constructor-arg value="1"></constructor-arg>
+        -->
+
+        <!-- Setter Injection -->
+        <property name="degree" value="B.tech"></property>
+        <property name="experience" value="1"></property>
+
+    </bean>
+
+    <bean id="studentData" class="com.day09.student">
+
+        <!-- Constructor Injection
+        <constructor-arg value="prashant"></constructor-arg>
+        <constructor-arg value="101"></constructor-arg>
+        <constructor-arg value="hyd"></constructor-arg>
+        <constructor-arg ref="studentResume"></constructor-arg>
+        -->
+
+        <!-- Setter Injection -->
+        <property name="name" value="prashant"></property>
+        <property name="id" value="101"></property>
+        <property name="address" value="hyd"></property>
+        <property name="resume" ref="studentResume"></property>
+
+    </bean>
+
+</beans>
