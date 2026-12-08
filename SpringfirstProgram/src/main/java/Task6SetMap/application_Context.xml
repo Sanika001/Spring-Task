@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:jee="http://www.springframework.org/schema/jee" xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd
+        http://www.springframework.org/schema/jee http://www.springframework.org/schema/jee/spring-jee.xsd"> <!-- bean definitions here -->
+
+<bean id="Product" class="Task6SetMap.Product">
+<constructor-arg name="productId" value="501"/>
+<constructor-arg name="productName" value="sagima"/>
+
+<property name="availableColors">
+<set>
+<value>Black</value>
+<value>Silver</value>
+<value>Blue</value>
+</set>
+</property>
+
+<property name="productFeatures">
+<list>
+<value>Bluetooth Calling</value>
+<value>Heart Rate Monitor</value>
+<value>water Resistant</value>
+</list>
+</property>
+
+<property name="sizePrices">
+<map>
+<entry key="Small" value="1999.0"/>
+<entry key="Medium" value="2499.0"/>
+<entry key="Large" value="2999.0"/>
+</map>
+</property>
+
+<property name="availableBrands">
+<array>
+<value>Noise</value>
+<value>Boat</value>
+<value>Fire-Boltt</value>
+</array>
+</property>
+</bean>
+</beans>
