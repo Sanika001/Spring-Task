@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Product Bean 1 -->
+
+    <bean id="product1" class="Task7CollectionInjection.Product">
+        <property name="productId" value="101"/>
+        <property name="productName" value="Laptop"/>
+        <property name="price" value="55000"/>
+    </bean>
+
+    <!-- Product Bean 2 -->
+
+    <bean id="product2" class="Task7CollectionInjection.Product">
+        <property name="productId" value="102"/>
+        <property name="productName" value="Mobile"/>
+        <property name="price" value="25000"/>
+    </bean>
+
+    <!-- Product Bean 3 -->
+
+    <bean id="product3" class="Task7CollectionInjection.Product">
+        <property name="productId" value="103"/>
+        <property name="productName" value="Headphones"/>
+        <property name="price" value="2000"/>
+    </bean>
+
+
+    <!-- Supplier Bean 1 -->
+
+    <bean id="supplier1" class="Task7CollectionInjection.Supplier">
+        <property name="supplierId" value="201"/>
+        <property name="supplierName" value="Rahul Traders"/>
+        <property name="location" value="Hyderabad"/>
+    </bean>
+
+    <!-- Supplier Bean 2 -->
+
+    <bean id="supplier2" class="Task7CollectionInjection.Supplier">
+        <property name="supplierId" value="202"/>
+        <property name="supplierName" value="Priya Electronics"/>
+        <property name="location" value="Pune"/>
+    </bean>
+
+    <!-- Supplier Bean 3 -->
+
+    <bean id="supplier3" class="Task7CollectionInjection.Supplier">
+        <property name="supplierId" value="203"/>
+        <property name="supplierName" value="Amit Enterprises"/>
+        <property name="location" value="Mumbai"/>
+    </bean>
+
+
+    <!-- Shopping Store Bean -->
+
+    <bean id="shoppingStore" class="Task7CollectionInjection.ShoppingStore">
+
+        <!-- Constructor Injection: Store Name -->
+
+        <constructor-arg value="ABC Online Shopping Store"/>
+
+        <!-- List Injection: Product Object References -->
+
+        <constructor-arg>
+            <list>
+                <ref bean="product1"/>
+                <ref bean="product2"/>
+                <ref bean="product3"/>
+            </list>
+        </constructor-arg>
+
+        <!-- Set Injection: Payment Methods -->
+
+        <constructor-arg>
+            <set>
+                <value>Cash on Delivery</value>
+                <value>UPI</value>
+                <value>Credit Card</value>
+                <value>Debit Card</value>
+            </set>
+        </constructor-arg>
+
+        <!-- Map Injection: Category and Supplier References -->
+
+        <constructor-arg>
+            <map>
+                <entry key="Electronics" value-ref="supplier1"/>
+                <entry key="Mobiles" value-ref="supplier2"/>
+                <entry key="Accessories" value-ref="supplier3"/>
+            </map>
+        </constructor-arg>
+
+    </bean>
+
+</beans>

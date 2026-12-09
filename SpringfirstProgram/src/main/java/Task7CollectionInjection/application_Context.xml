@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Doctor Bean 1 -->
+
+    <bean id="doctor1" class="Task7CollectionInjection.Doctor">
+        <constructor-arg value="101"/>
+        <constructor-arg value="Rahul Sharma"/>
+        <constructor-arg value="Cardiology"/>
+        <constructor-arg value="800"/>
+    </bean>
+
+    <!-- Doctor Bean 2 -->
+
+    <bean id="doctor2" class="Task7CollectionInjection.Doctor">
+        <constructor-arg value="102"/>
+        <constructor-arg value="Priya Patil"/>
+        <constructor-arg value="Neurology"/>
+        <constructor-arg value="1000"/>
+    </bean>
+
+    <!-- Doctor Bean 3 -->
+
+    <bean id="doctor3" class="Task7CollectionInjection.Doctor">
+        <constructor-arg value="103"/>
+        <constructor-arg value="Amit Verma"/>
+        <constructor-arg value="Orthopedic"/>
+        <constructor-arg value="700"/>
+    </bean>
+
+    <!-- Hospital Bean -->
+
+    <bean id="hospital" class="Task7CollectionInjection.Hospital">
+
+        <!-- Constructor Injection -->
+
+        <constructor-arg value="City Care Hospital"/>
+
+        <!-- List Injection -->
+
+        <constructor-arg>
+            <list>
+                <value>Cardiology</value>
+                <value>Neurology</value>
+                <value>Orthopedic</value>
+                <value>Dermatology</value>
+            </list>
+        </constructor-arg>
+
+        <!-- Set Injection -->
+
+        <constructor-arg>
+            <set>
+                <value>ICU</value>
+                <value>Emergency</value>
+                <value>Ambulance</value>
+                <value>Pharmacy</value>
+            </set>
+        </constructor-arg>
+
+        <!-- Map Injection with Doctor Object References -->
+
+        <constructor-arg>
+            <map>
+                <entry key="101" value-ref="doctor1"/>
+                <entry key="102" value-ref="doctor2"/>
+                <entry key="103" value-ref="doctor3"/>
+            </map>
+        </constructor-arg>
+
+    </bean>
+
+</beans>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:jee="http://www.springframework.org/schema/jee" xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd
+        http://www.springframework.org/schema/jee http://www.springframework.org/schema/jee/spring-jee.xsd"> <!-- bean definitions here -->
+
+<!-- faculty Bean 1 -->
+<bean id="Faculty1" class="Task7CollectionInjection.Faculty">
+<property name="facultyid" value="101"/>
+<property name="facultyname" value="sagima"/>
+<property name="specialization" value="Java development"/>
+</bean>
+
+<!-- faculty Bean 2 -->
+<bean id="Faculty2" class="Task7CollectionInjection.Faculty">
+<property name="facultyid" value="102"/>
+<property name="facultyname" value="saki"/>
+<property name="specialization" value="python development"/>
+</bean>
+
+<!-- faculty Bean 3 -->
+<bean id="Faculty3" class="Task7CollectionInjection.Faculty">
+<property name="facultyid" value="103"/>
+<property name="facultyname" value="sakhi"/>
+<property name="specialization" value="Azure"/>
+</bean>
+
+<!-- faculty Bean 4 -->
+<bean id="Faculty4" class="Task7CollectionInjection.Faculty">
+<property name="facultyid" value="104"/>
+<property name="facultyname" value="sati"/>
+<property name="specialization" value="Data science"/>
+</bean>
+
+<!-- College Bean -->
+<bean id="College" class="Task7CollectionInjection.College">
+<property name="collegename" value="bncoe"/>
+
+<!-- list injection -->
+<property name="studentnames">
+<list>
+<value>sanika</value>
+<value>saki</value>
+<value>sakhi</value>
+<value>sati</value>
+</list>
+</property>
+
+<!-- set injection -->
+<property name="courses">
+<set>
+<value>Java</value>
+<value>Python</value>
+<value>Database</value>
+<value>Azure</value>
+</set>
+</property>
+
+<!-- Map injection with object references -->
+<property name="facultydetails">
+<map>
+<entry key="java faculty" value-ref="Faculty1"/>
+<entry key="python faculty" value-ref="Faculty2"/>
+<entry key="Azure faculty" value-ref="Faculty3"/>
+<entry key="database faculty" value-ref="Faculty4"/>
+</map>
+</property>
+
+</bean>
+</beans>
