@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="course" class="Task8Autowire.Course">
+    <property name="courseid" value="1111"/>
+    <property name="coursename" value="python"/>
+    </bean>
+    
+    <bean id="Student" class="Task8Autowire.Student" autowire="byName">
+    <property name="stuid" value="11"/>
+    <property name="stuname" value="sagima"/>
+    
+    </bean>
+    </beans>
