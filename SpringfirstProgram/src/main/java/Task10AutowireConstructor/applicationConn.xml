@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Address Bean: Constructor Injection -->
+<bean id="petrolEngine" class="Task10AutowireConstructor.Engine">
+<constructor-arg value="Petrol"/>
+<constructor-arg value="150"/>
+</bean>
+
+<bean id="dieselEngine" class="Task10AutowireConstructor.Engine">
+<constructor-arg value="Diesel"/>
+<constructor-arg value="120"/>
+</bean>
+
+<bean id="Car" class="Task10AutowireConstructor.Car" autowire="constructor">
+<constructor-arg name="carName" value="Creta"/>
+</bean>
+</beans>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Address Bean: Constructor Injection -->
+<bean id="Course" class="Task10AutowireConstructor.Course">
+<constructor-arg value="Java"/>
+<constructor-arg value="45000"/>
+</bean>
+
+<bean id="Student" class="Task10AutowireConstructor.Student" autowire="constructor">
+<constructor-arg name="studentId" value="2021"/>
+<constructor-arg name="studentName" value="Sagima"/>
+</bean>
+</beans>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+       
+<bean id="samsungBattery" class="Task10AutowireConstructor.Battery">
+<constructor-arg value="5000"/>
+<constructor-arg value="Samsung"/>
+</bean>
+
+<bean id="realmeBattery" class="Task10AutowireConstructor.Battery">
+<constructor-arg value="6000"/>
+<constructor-arg value="Realme"/>
+</bean>
+
+<bean id="Mobile" class="Task10AutowireConstructor.Mobile" autowire="constructor">
+<constructor-arg name="mobileName" value="Samsung Galaxy"/>
+</bean>
+  </beans>
+  

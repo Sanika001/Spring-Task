@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Address Bean: Constructor Injection -->
+<bean id="Dept" class="Task10AutowireConstructor.Dept">
+<constructor-arg value="IT"/>
+<constructor-arg value="Hyd"/>
+</bean>
+
+<bean id="Emp" class="Task10AutowireConstructor.Emp" autowire="constructor">
+<constructor-arg name="empId" value="1111"/>
+<constructor-arg name="empName" value="Sagima"/>
+</bean>
+</beans>
