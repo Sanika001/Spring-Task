@@ -1,3 +1,4 @@
+
 package Task11Singleton;
 
 public class PrintesTest 

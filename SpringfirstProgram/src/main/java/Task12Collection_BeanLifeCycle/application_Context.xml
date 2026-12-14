@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="library"
+          class="Task12Collection_BeanLifeCycle.Library"
+          init-method="init"
+          destroy-method="destroy">
+
+        <!-- Constructor Injection -->
+        <constructor-arg value="City Library"/>
+
+        <!-- List Injection -->
+        <property name="books">
+            <list>
+                <value>Core Java</value>
+                <value>Spring Framework</value>
+                <value>Effective Java</value>
+            </list>
+        </property>
+
+        <!-- Set Injection -->
+        <property name="authors">
+            <set>
+                <value>Herbert Schildt</value>
+                <value>Craig Walls</value>
+                <value>Joshua Bloch</value>
+            </set>
+        </property>
+
+        <!-- Map Injection -->
+        <property name="bookQuantity">
+            <map>
+                <entry key="Core Java" value="10"/>
+                <entry key="Spring Framework" value="5"/>
+                <entry key="Effective Java" value="8"/>
+            </map>
+        </property>
+
+    </bean>
+
+</beans>
